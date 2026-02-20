@@ -1,0 +1,14 @@
+[
+    {"product_id": "P1001", "name": "USB-C Cable", "price": 9.99, "stock": 30},
+    {"product_id": "P1002", "name": "Wireless Mouse", "price": 19.99, "stock": 15},
+    {"product_id": "P1003", "name": "Gaming Controller", "price": 49.99, "stock": 16},
+    {"product_id": "P1004", "name": "Gaming Headset", "price": 59.99, "stock": 20},
+    {"product_id": "P1005", "name": "Gaming Mouse Pad XL", "price": 14.99, "stock": 35},
+    {"product_id": "P1006", "name": "Gaming Chair", "price": 189.99, "stock": 6},
+    {"product_id": "P1007", "name": "27-inch Gaming Monitor", "price": 279.99, "stock": 10},
+    {"product_id": "P1008", "name": "Portable SSD 1TB", "price": 79.99, "stock": 14},
+    {"product_id": "P1009", "name": "Webcam 1080p", "price": 44.99, "stock": 18},
+    {"product_id": "P1010", "name": "Smart Power Strip", "price": 32.99, "stock": 20},
+    {"product_id": "P1011", "name": "LED Desk Lamp", "price": 29.99, "stock": 22},
+    {"product_id": "P1012", "name": "Laptop Stand", "price": 34.99, "stock": 25}
+]
